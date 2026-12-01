@@ -1,4 +1,4 @@
-# DBD Skill Checks Detection — README
+# DBD Skill Checks Detection
 \*README for a V6.2\*
 
 ## Disclaimer
